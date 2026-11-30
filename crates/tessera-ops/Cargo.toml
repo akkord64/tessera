@@ -1,0 +1,14 @@
+[package]
+name = "tessera-ops"
+version = "0.0.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+blake3.workspace = true
+objc2 = "0.6.5"
+objc2-foundation = { version = "0.3.2", features = ["NSFileManager", "NSURL", "NSString", "NSError", "NSArray"] }
+
+[dev-dependencies]
+tempfile.workspace = true
+xattr = "1.7.0"

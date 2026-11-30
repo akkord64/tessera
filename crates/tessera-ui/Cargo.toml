@@ -1,0 +1,20 @@
+[package]
+name = "tessera-ui"
+version = "0.0.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+gpui.workspace = true
+tessera-archive = { path = "../tessera-archive" }
+tessera-core = { path = "../tessera-core" }
+tessera-fs = { path = "../tessera-fs" }
+tessera-ops = { path = "../tessera-ops" }
+tessera-remote = { path = "../tessera-remote" }
+tessera-secrets = { path = "../tessera-secrets" }
+tessera-term = { path = "../tessera-term" }
+tessera-tools = { path = "../tessera-tools" }
+
+[dev-dependencies]
+gpui = { workspace = true, features = ["test-support"] }
+tempfile.workspace = true

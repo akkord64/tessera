@@ -1,0 +1,16 @@
+[package]
+name = "tessera-remote"
+version = "0.0.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+blake3.workspace = true
+opendal = { version = "0.59.5", features = ["services-fs", "services-memory", "services-sftp", "services-s3", "services-webdav"] }
+tessera-ops = { path = "../tessera-ops" }
+tessera-secrets = { path = "../tessera-secrets" }
+thiserror.workspace = true
+tokio = { version = "1.54.1", features = ["rt", "rt-multi-thread", "macros"] }
+
+[dev-dependencies]
+tempfile.workspace = true

@@ -1,0 +1,6 @@
+# English: the source language. One `key = text` per line; {name} marks a placeholder.
+status.loading = Loading…
+status.items = {n} items · {sel} selected
+terminal.exited = Terminal · shell exited · Cmd-` closes
+terminal.typing = Terminal · typing here · Ctrl-` returns to the panes
+terminal.following = Terminal · follows the active folder · Ctrl-` to type here
